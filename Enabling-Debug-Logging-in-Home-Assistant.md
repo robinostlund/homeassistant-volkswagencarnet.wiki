@@ -1,5 +1,3 @@
-# Enabling Debug Logging in Home Assistant
-
 Debug logging is a valuable tool for troubleshooting and diagnosing issues. By enabling debug logging, you can gain deeper insight into the communication between Home Assistant and the external service, helping you to identify and resolve problems that may arise. This wiki page provides step-by-step instructions on how to enable debug logging in Home Assistant.
 
 ## Prerequisites
