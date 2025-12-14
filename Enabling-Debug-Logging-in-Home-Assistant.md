@@ -15,7 +15,7 @@ Follow these steps to enable debug logging in Home Assistant:
 2. **Find the Integration:** Locate the `Volkswagen WeConnect` integration.
 3. **Enable Debug Logging:** Click the three-dot menu in the top-right corner of the integration card and select **Enable debug logging**.
 
-<img width="1783" height="389" alt="Screenshot 2025-12-14 at 13 38 11" src="https://github.com/user-attachments/assets/7d4edbd2-8b7f-4cb9-b3db-06643d40af90" />
+<img width="1383" height="302" alt="Screenshot 2025-12-14 at 13 38 11" src="https://github.com/user-attachments/assets/7d4edbd2-8b7f-4cb9-b3db-06643d40af90" />
 
 4. **Review Logs:** Check the Home Assistant logs for debug messages related to `volkswagencarnet`.
 
