@@ -23,4 +23,4 @@ Follow these steps to enable debug logging in Home Assistant:
 
 Once troubleshooting is complete, it’s recommended to disable debug logging to avoid unnecessary log output. To do so, return to the integration page and turn off debug logging using the same menu.
 
-<img width="1037" height="393" alt="Screenshot 2025-12-14 at 13 45 42" src="https://github.com/user-attachments/assets/703a6fd6-bc3e-4113-84ef-b1879d3f233c" />
+<img width="1000" height="378" alt="Screenshot 2025-12-14 at 13 45 42" src="https://github.com/user-attachments/assets/703a6fd6-bc3e-4113-84ef-b1879d3f233c" />
